@@ -1,0 +1,5 @@
+/telegram_temp_download
+/telegram_zips
+/venv
+.env
+telegram_session.session
